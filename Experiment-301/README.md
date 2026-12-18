@@ -169,8 +169,12 @@ Result received = 20
 
 <!-- Student: paste your output screenshot here, e.g. ![Output Image](output.png) -->
 
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/a4b32dc0-3b3f-4e4a-a5a1-e3873a35a4ab" />
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/b7ea47ff-3a4c-4948-9730-9a8730a438f2" />
+
 <br>
 <br>
+
 <br>
 <br>
 
