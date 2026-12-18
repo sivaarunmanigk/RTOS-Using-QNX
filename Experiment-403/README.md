@@ -126,6 +126,7 @@ Actual: 4.512345 ms
 ## Output
 
 <!-- Student: paste your output screenshot here, e.g. ![Output Image](output.png) -->
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/9ab517bd-c202-4985-a9a2-54a1489bdf69" />
 
 <br>
 <br>
