@@ -126,6 +126,9 @@ Final Counter Value = 10
 
 <!-- Student: paste your output screenshot here, e.g. ![Output Image](output.png) -->
 
+<img width="1257" height="746" alt="Screenshot 2026-12-18 193429" src="https://github.com/user-attachments/assets/86b87a92-e0bc-44a2-b5ad-35b007a9cec3" />
+
+
 <br>
 <br>
 <br>
